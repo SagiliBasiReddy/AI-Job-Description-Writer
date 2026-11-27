@@ -1,0 +1,65 @@
+[
+  {
+    "phrase": "young and energetic",
+    "category": "Age-related language",
+    "alternative": "motivated and proactive",
+    "reason": "Age-associated wording may exclude qualified applicants who are older.",
+    "severity": "high"
+  },
+  {
+    "phrase": "young",
+    "category": "Age-related language",
+    "alternative": "motivated",
+    "reason": "Directly age-associated wording may exclude qualified candidates who are older.",
+    "severity": "high"
+  },
+  {
+    "phrase": "energetic",
+    "category": "Context-dependent language",
+    "alternative": "proactive and enthusiastic",
+    "reason": "This phrase can imply an age stereotype when used for applicant screening; review whether the role's actual requirement is preserved by the alternative.",
+    "severity": "medium"
+  },
+  {
+    "phrase": "salesman",
+    "category": "Gendered language",
+    "alternative": "sales representative",
+    "reason": "Gender-specific job titles can exclude candidates or imply a gender preference.",
+    "severity": "medium"
+  },
+  {
+    "phrase": "native english speaker",
+    "category": "Language-related exclusion",
+    "alternative": "English proficiency appropriate for the role",
+    "reason": "Native-speaker requirements can create unnecessary barriers when proficiency is what the role needs.",
+    "severity": "high"
+  },
+  {
+    "phrase": "native speaker",
+    "category": "Language-related exclusion",
+    "alternative": "English proficiency appropriate for the role",
+    "reason": "Native-speaker wording may create an unnecessary barrier when role-relevant language proficiency is sufficient.",
+    "severity": "high"
+  },
+  {
+    "phrase": "digital native",
+    "category": "Age-related implication",
+    "alternative": "comfortable using digital technologies",
+    "reason": "The phrase may imply an age preference and does not clearly state the required capability.",
+    "severity": "medium"
+  },
+  {
+    "phrase": "he will",
+    "category": "Gendered language",
+    "alternative": "the selected candidate will",
+    "reason": "Gender-specific pronouns can exclude candidates and are unnecessary in job requirements.",
+    "severity": "medium"
+  },
+  {
+    "phrase": "culture fit",
+    "category": "Subjective screening",
+    "alternative": "alignment with demonstrated team values",
+    "reason": "Subjective language can hide inconsistent standards and unrelated personal preferences.",
+    "severity": "medium"
+  }
+]
